@@ -1,0 +1,10 @@
+# ninja log v6
+10	644	7778505565523083	DatabaseExample_autogen/timestamp	4152fb3cc9362191
+10	644	7778505565523083	DatabaseExample_autogen/mocs_compilation.cpp	4152fb3cc9362191
+10	644	7778505565523083	C:/Users/host2/OneDrive/Desktop/08/08_PreDataBase/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/DatabaseExample_autogen/timestamp	4152fb3cc9362191
+10	644	7778505565523083	C:/Users/host2/OneDrive/Desktop/08/08_PreDataBase/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/DatabaseExample_autogen/mocs_compilation.cpp	4152fb3cc9362191
+665	2095	7778505566340269	CMakeFiles/DatabaseExample.dir/dbdata.cpp.obj	bd5ef8b5e872c606
+652	2398	7778505566215112	CMakeFiles/DatabaseExample.dir/DatabaseExample_autogen/mocs_compilation.cpp.obj	545c46bcffcb5ce7
+657	2403	7778505566260290	CMakeFiles/DatabaseExample.dir/main.cpp.obj	ae75270358970561
+660	2718	7778505566290281	CMakeFiles/DatabaseExample.dir/mainwindow.cpp.obj	68f215a2b08eb609
+2718	2883	7778505586880090	DatabaseExample.exe	ee4c954392553e34
